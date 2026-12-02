@@ -2,6 +2,12 @@
 
 React + Vite（JavaScript）製のタスクボードアプリ。タスクの追加・完了切替・削除ができる。
 
+## 技術スタックと命名規約
+
+- React、Vite、JavaScript、CSS、ブラウザの localStorage を使用し、GitHub Pages に公開する。
+- React コンポーネントとそのファイル名は PascalCase にする（例: `TaskForm.jsx`、`TaskItem.jsx`）。
+- ユーティリティとカスタムフックのファイル名は camelCase にする（例: `taskStorage.js`、`useStoredTasks.js`）。
+
 ## コマンド
 
 - 開発サーバー: `npm run dev`（http://localhost:5173）
