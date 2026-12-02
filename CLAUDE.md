@@ -42,3 +42,7 @@ React + Vite（JavaScript）製のタスクボードアプリ。タスクの追�
 - 秘密情報は値をこのファイルにも書かない。変数名だけを書き、値は `.env.example` に
   プレースホルダとして置く。
 - API キー・トークン・パスワードをソースにハードコードしない。
+
+## デプロイ先
+
+https://Yumie-MISHIMA.github.io/task-board/
